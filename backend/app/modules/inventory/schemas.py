@@ -1,0 +1,5 @@
+"""Request and response validation contracts for inventory.
+
+Scaffold only. Stock balances, atomic reservations, expiry and audited adjustments.
+Implement alongside the relevant use case; no store behavior is enabled here.
+"""

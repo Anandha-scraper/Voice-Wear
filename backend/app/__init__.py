@@ -1,0 +1,1 @@
+"""Voice Wear app package."""

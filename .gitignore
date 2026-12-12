@@ -1,0 +1,21 @@
+# Dependencies and local environments
+node_modules/
+.venv/
+.env
+.env.*
+!.env.example
+# Generated output
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+# Private local content
+uploads/
+!/backend/app/modules/uploads/
+*.log

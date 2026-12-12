@@ -1,0 +1,14 @@
+:root {
+  --color-background: #f6f5f3;
+  --color-foreground: #121212;
+  --color-muted: #575551;
+  --color-border: #d9d6d2;
+  --paper: #fff;
+  --ink: #111;
+  --surface: #eceae7;
+  --content-width: 90rem;
+  --gutter: clamp(1.15rem, 5.5vw, 5.7rem);
+  --font-body: "Inter Variable", Arial, sans-serif;
+  --font-display: "Archivo Black", Arial, sans-serif;
+  --ease-out: cubic-bezier(.2,.7,.3,1);
+}
