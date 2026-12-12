@@ -1,7 +1,6 @@
 # Voice Wear
 
 Clothing e-commerce project using one Next.js application and one modular FastAPI backend.
-Repository: `git@github.com:Anandha-scraper/Voice-Wear.git`.
 
 ## Current status
 
